@@ -5,9 +5,9 @@
 <h2 align="left">Work & writing</h2>
 
 <ul>
-  <li><a href="https://art.krixnx.xyz">Creative portfolio — Krishna Kant Maharshi / kantcancook / psyx</a></li>
-  <li><a href="https://art.krixnx.xyz/blog">KTWK Blog — Kezual Talks w Kant</a></li>
-  <li><a href="https://art.krixnx.xyz/about-ktwk">About KTWK and its artist conversations</a></li>
+  <li><a href="https://www.kantcancook.xyz">Creative portfolio — Krishna Kant Maharshi / kantcancook / psyx</a></li>
+  <li><a href="https://www.kantcancook.xyz/blog">KTWK Blog — Kezual Talks w Kant</a></li>
+  <li><a href="https://www.kantcancook.xyz/about-ktwk">About KTWK and its artist conversations</a></li>
 </ul>
 
 <h2 align="left">About me</h2>
